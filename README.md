@@ -227,14 +227,6 @@ Put the dataset `.xlsx` in the same folder. It should be the only `.xlsx` file t
 
 🐙 **GitHub:** [Faria01-alt](https://github.com/Faria01-alt)  
 🔗 **LinkedIn:** [Faria Afrose Chowdhury](https://www.linkedin.com/in/faria-afrose-ete/)  
-📧 **Email:** your-email@example.com
-
-*If you find this project useful, ⭐ star this repository and share your feedback! 🚀*
-
----
-
-`#SleepDisorder` `#SleepHealth` `#MachineLearning` `#DataScience` `#Python` `#Statistics` `#LogisticRegression` `#RandomForest` `#StudentHealth` `#Bangladesh`)  
-📧 **Email:** your-email@example.com
 
 *If you find this project useful, ⭐ star this repository and share your feedback! 🚀*
 

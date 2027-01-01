@@ -112,7 +112,7 @@ Put the dataset `.xlsx` in the same folder. It should be the only `.xlsx` file t
 **Faria Afrose Chowdhury**
 
 🐙 **GitHub:** [Faria01-alt](https://github.com/Faria01-alt)  
-🔗 **LinkedIn:** [Faria Afrose Chowdhury](# Beyond Sleep Hours
+🔗 **LinkedIn:** [Faria Afrose Chowdhury](https://www.linkedin.com/in/faria-afrose-ete/)
 
 *If you find this project useful, ⭐ star this repository and share your feedback! 🚀*
 
